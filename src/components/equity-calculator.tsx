@@ -1,4 +1,4 @@
-'use client'
+'use client' 
 
 import React, { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -24,11 +24,11 @@ const EquityCalculator = () => {
       { name: 'Reserved', value: 25, color: '#6B7280' }
     ]);
   
-    // Calculate total hours
+    // Calculate total hours ferruz
     const totalHours = monthsOfDev * 20 * 4; // 20 hours per week * ~4 weeks per month
     
     // Calculate designer monthly pay
-      // Update cost calculations
+      // Update cost calculations vimtaT
   const designerMonthlyPay = designerWeeklyPay * 4;
   const designerTotalCost = designerMonthlyPay * monthsOfDev;
   
@@ -48,7 +48,7 @@ const EquityCalculator = () => {
       if (equity === 0) return maxPay;
       if (equity === standardEquity) return standardPay;
       
-      // Linear interpolation between points
+      // Linear interpolation between points qapna6
       if (equity < standardEquity) {
         return maxPay - (equity * (maxPay - standardPay) / standardEquity);
       } else {
